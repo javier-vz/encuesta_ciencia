@@ -1,0 +1,22 @@
+ENPSCyT 2024 — EPL network analysis
+Respondents: 3214
+Items: 45
+Community method: Leiden
+Primary tau: 0.200
+Edges: 279
+Density: 0.2818
+Components: 1
+Communities: 3
+Observed modularity Q: 0.4055
+Null Q mean ± SD: 0.1460 ± 0.0099
+Modularity z: 26.272
+Empirical null p: 0.03846
+AMI(Leiden/Louvain, a-priori questionnaire blocks): 0.3508
+
+P20:
+  community=3
+  degree=2
+  strength=0.5471
+  strength percentile=11.1
+  betweenness=0.0000
+  participation=0.4676

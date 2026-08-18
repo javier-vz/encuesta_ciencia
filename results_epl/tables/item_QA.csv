@@ -1,0 +1,46 @@
+variable,description,block,n_valid,missing_rate
+P11,P11 Qué tan atractiva diría que es la profesión de Científico,Scientist image,3016,0.06160547604231487
+P12,P12 Qué tan gratificante diría que es la profesión de Científico,Scientist image,2910,0.09458618543870566
+P13,P13 Qué tan remunerada diría que es la profesión de Científico,Scientist image,2509,0.2193528313627878
+P14,P14 Qué tan prestigiosa diría que es la profesión de Científico,Scientist image,2939,0.08556316116988177
+P18,P18 El Estado destina recursos económicos para financiar la investigación científica y el desarrollo tecnológico en nuestro país. Considera que la inversión es…,Science system & investment,2764,0.14001244555071563
+P19,P19 Dígame si está de acuerdo o en desacuerdo con la siguiente afirmación: “El Estado debe aumentar los recursos que destina a la investigación científica y el desarrollo tecnológico”.,Science system & investment,2921,0.0911636589919104
+P20,"P20 El dinero del Estado es limitado, y gastar más en un área significa tener menos para otras. Tomando esto en cuenta, el dinero destinado en los próximos años a investigación científica y desarrollo tecnológico, ¿tendría que aumentar, permanece",Science system & investment,2876,0.10516490354698195
+P22,"P22 En su opinión, ¿nuestro país está adelantado, en un lugar intermedio, o atrasado con respecto al desarrollo de la ciencia y la tecnología?",Science system & investment,3113,0.03142501555693839
+P25,"P25 ¿Cree que en el futuro la investigación científica y el desarrollo tecnológico van a tener en el Perú un lugar muy destacado, bastante destacado, poco destacado o nada destacado?",Science system & investment,2969,0.07622899813316739
+P29,"P29 Cambiando de tema, si tuviera que hacer un balance de la ciencia y la tecnología teniendo en cuenta todos los aspectos positivos y negativos, ¿cuál de las siguientes opciones reflejaría mejor su opinión?",General S&T attitudes,2836,0.11761045426260112
+P35,P35 Actualmente se habla mucho sobre “inteligencia artificial” como un tipo de tecnología que está cambiando nuestras vidas y lo seguirá haciendo cada vez más en el futuro,AI attitudes,3120,0.02924704418170504
+P36,"P36 ¿Cree que la “inteligencia artificial” tendrá efectos muy positivos, positivos, negativos, o muy negativos en el desarrollo futuro de la sociedad?",AI attitudes,2684,0.16490354698195395
+P26_2,P26_2 La ciencia y la tecnología son responsables por la mayor parte de los problemas medioambientales que tenemos en la actualidad.,General S&T attitudes,3011,0.06316116988176727
+P26_3,"P26_3 La ciencia y la tecnología van a ayudar a curar enfermedades como el Sida, el cáncer, etcétera.",General S&T attitudes,3061,0.04760423148724331
+P26_4,P26_4 Dependemos demasiado de la ciencia y no lo suficiente de la Fe.,General S&T attitudes,3032,0.0566272557560672
+P26_5,P26_5 El desarrollo científico-tecnológico ayudará a disminuir las desigualdades sociales.,General S&T attitudes,2969,0.07622899813316739
+P26_6,"P26_6 Debido a su conocimiento, los científicos tienen un poder que los vuelve peligrosos.",General S&T attitudes,2968,0.07654013690105788
+P26_7,P26_7 Si una nueva tecnología ofrece beneficios debería ser utilizada aunque no conozcamos todas las consecuencias.,General S&T attitudes,3017,0.06129433727442439
+P26_8,P26_8 Los científicos no se esfuerzan demasiado en informar al público sobre su trabajo.,General S&T attitudes,2949,0.08245177349097697
+P26_9,P26_9 La ciencia y la tecnología están haciendo que nuestras vidas sean más fáciles y cómodas.,General S&T attitudes,3028,0.05787181082762912
+P30_1,P30_1 Gracias a la ciencia y la tecnología nuestros hijos van a tener más oportunidades.,General S&T attitudes,3068,0.04542626011200996
+P30_2,P30_2 La ciencia hace que nuestro modo de vida cambie demasiado rápido.,General S&T attitudes,3047,0.051960174237710016
+P30_3,P30_3 La ciencia y la tecnología eliminarán la pobreza y el hambre en el mundo.,General S&T attitudes,3032,0.0566272557560672
+P30_4,P30_4 Los beneficios de la ciencia y la tecnología son mayores que los perjuicios que puedan ocasionar.,General S&T attitudes,2982,0.07218419415059116
+P30_5,P30_5 La ciencia y la tecnología están produciendo un estilo de vida artificial.,General S&T attitudes,2964,0.0777846919726198
+P30_6,P30_6 Gracias a la ciencia y la tecnología los recursos del planeta no se extinguirán nunca.,General S&T attitudes,2938,0.08587429993777225
+P30_7,P30_7 La ciencia y la tecnología contribuyen a mejorar el medio ambiente.,General S&T attitudes,3013,0.06253889234598631
+P30_8,P30_8 La ciencia y la tecnología pueden resolver cualquier tipo de problemas.,General S&T attitudes,3022,0.059738643434972
+P30_9,P30_9 Quienes pagan a los científicos pueden influirlos para que lleguen a las conclusiones que les convienen.,General S&T attitudes,2945,0.08369632856253889
+P37_1,P37_1 Nivel de acuerdo con que la IA Resolverá complejos problemas sociales,AI attitudes,2875,0.10547604231487244
+P37_2,P37_2 Nivel de acuerdo con que la IA Amenaza el desarrollo de la sociedad,AI attitudes,2903,0.09676415681393902
+P37_3,P37_3 Nivel de acuerdo con que la IA Favorece el desarrollo de la economía,AI attitudes,2884,0.10267579340385811
+P37_4,P37_4 Nivel de acuerdo con que la IA Aumentará nuestra calidad de vida,AI attitudes,2919,0.09178593652769135
+P37_5,P37_5 Nivel de acuerdo con que la IA Generará muchos más daños que beneficios,AI attitudes,2892,0.1001866832607343
+P37_6,P37_6 Nivel de acuerdo con que la IA Será una buena compañía para nuestra vida cotidiana,AI attitudes,2900,0.09769757311761046
+P37_7,P37_7 Nivel de acuerdo con que la IA Ayudará a crear más empleos,AI attitudes,2910,0.09458618543870566
+P37_8,P37_8 Nivel de acuerdo con que la IA Es negativa para el desarrollo de la sociedad,AI attitudes,2896,0.09894212818917238
+P37_9,P37_9 Nivel de acuerdo con que la IA Aumentará el dominio de las máquinas sobre las personas,AI attitudes,2922,0.09085252022401992
+P37_10,P37_10 Nivel de acuerdo con que la IA Mejora la evolución de la sociedad,AI attitudes,2881,0.10360920970752956
+P37_11,P37_11 Nivel de acuerdo con que la IA Hará que se pierdan más puestos de trabajo,AI attitudes,2936,0.0864965774735532
+P37_12,P37_12 Nivel de acuerdo con que la IA Creará muchos más problemas que soluciones,AI attitudes,2908,0.09520846297448662
+P37_13,P37_13 Nivel de acuerdo con que la IA Nos ayudará a cuidar mejor nuestra salud,AI attitudes,2931,0.0880522713130056
+P37_14,P37_14 Nivel de acuerdo con que la IA Creará divisiones sociales,AI attitudes,2832,0.11885500933416304
+P37_15,P37_15 Nivel de acuerdo con que la IA Nos ayuda a tomar mejores decisiones,AI attitudes,2885,0.10236465463596764
+P37_16,P37_16 Nivel de acuerdo con que la IA Controlará nuestra vida privada,AI attitudes,2906,0.09583074051026758

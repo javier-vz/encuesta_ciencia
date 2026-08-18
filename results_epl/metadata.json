@@ -1,0 +1,11 @@
+{
+  "csv": "ENPSCYT 2024.csv",
+  "dictionary": "Diccionario Base de datos ENC_ENPSCYT 2024.xlsx",
+  "seed": 20260817,
+  "tau": 0.2,
+  "nulls": 25,
+  "community_method": "Leiden",
+  "excluded_duplicate_item": "P26_1",
+  "retained_repeat": "P26_9",
+  "survey_weight": "Fexp"
+}
